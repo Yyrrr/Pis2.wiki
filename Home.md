@@ -1,6 +1,7 @@
 # Лабораторная работа №5
 ## Описание выбранного процесса в формате прецедента Use Case
-** Диаграмма UML Use Case:**
+
+**Диаграмма UML Use Case:**
 
 ![use case](https://imageup.ru/img99/4110149/snimok-ekrana-2022-12-13-084455.jpg)
 
