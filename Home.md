@@ -68,3 +68,9 @@
 **Диаграмма UML Sequence:**
 
 ![image](https://imageup.ru/img257/4110156/snimok-ekrana-2022-12-13-084749.jpg)
+## Описание состава в формате UML (Component)
+**Описываемый объект:** Структура взаимодействия компонентов модуля
+
+**Диаграмма UML Component:**
+
+![image](https://imageup.ru/img8/4110168/snimok-ekrana-2022-12-13-085023.jpg)
