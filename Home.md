@@ -66,4 +66,4 @@
 **Описываемые процессы и потоки данных:** A41 Изменение статуса
 **Диаграмма UML Sequence:**
 
-![image](imageup.ru/4110156)
+![image](https://imageup.ru/img257/4110156/snimok-ekrana-2022-12-13-084749.jpg)
