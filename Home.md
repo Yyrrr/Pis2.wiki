@@ -6,8 +6,6 @@
 2. **Название прецедента:** автоматизация проверки работы студента
 3. **Контекст:** Работа информационной системы поддержки процесса проверки работ 
 4. **Участники** (actors) и цели (goals):
-<html><body>
-<!--StartFragment--><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;" id="docs-internal-guid-d6505a8f-7fff-5e17-691d-4ad0b3514c08"></p><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Участник | Категория | Цель
 -- | -- | --
